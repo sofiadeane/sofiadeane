@@ -37,8 +37,15 @@ Currently on my 4th-year of **Information Systems Engineering** Bachelors, study
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sofiadeane&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0a0f&title_color=4F46E5&icon_color=4F46E5&text_color=c9d1d9)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sofiadeane&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0a0f&title_color=4F46E5&text_color=c9d1d9)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sofiadeane&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0a0f&title_color=4F46E5&icon_color=4F46E5&text_color=c9d1d9">
+  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=sofiadeane&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=4F46E5&icon_color=4F46E5&text_color=24292f">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sofiadeane&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0a0f&title_color=4F46E5&text_color=c9d1d9">
+  <img alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sofiadeane&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=4F46E5&text_color=24292f">
+</picture>
 
 </div>
 
