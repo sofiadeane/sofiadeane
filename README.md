@@ -1,78 +1,174 @@
-<div align="center">
+<p align="center">
+<a href="https://sofiadeane.github.io/en/"><picture>
+<source media="(max-width: 600px)" srcset="assets/hero-narrow-dark.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/hero-wide-dark.svg">
+<img src="assets/hero-wide-light.svg" width="100%" alt="Sofía María Deane. Data, software and design so that complex things become simple. Information Systems Engineering student (UTN). Full-stack developer with a foundation in data and UX. Looking for an internship or first job. See my portfolio.">
+</picture></a>
+</p>
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:9aedc4,50:4F46E5,100:0a0a0f&height=220&section=header&text=Sofia%20Maria%20Deane&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Distributed%20Systems%20%7C%20FullStack%20Developer&descSize=16&descAlignY=58&descAlign=50)
+<p align="center"><a href="https://sofiadeane.github.io/en/"><picture><source media="(max-width: 600px)" srcset="assets/menu-portfolio-narrow.webp"><img src="assets/menu-portfolio-wide.webp" width="20%" alt="Portfolio"></picture></a><a href="https://sofiadeane.github.io/en/unica/proyectos/"><picture><source media="(max-width: 600px)" srcset="assets/menu-projects-narrow.webp"><img src="assets/menu-projects-wide.webp" width="20%" alt="Projects"></picture></a><a href="https://sofiadeane.github.io/en/unica/dashboard/"><picture><source media="(max-width: 600px)" srcset="assets/menu-dashboard-narrow.webp"><img src="assets/menu-dashboard-wide.webp" width="20%" alt="Dashboard"></picture></a><a href="https://www.linkedin.com/in/sofia-maria-deane-5a7285275/"><picture><source media="(max-width: 600px)" srcset="assets/menu-linkedin-narrow.webp"><img src="assets/menu-linkedin-wide.webp" width="20%" alt="LinkedIn"></picture></a><a href="mailto:sofiamariadeane@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/menu-email-narrow.webp"><img src="assets/menu-email-wide.webp" width="20%" alt="Email"></picture></a></p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sofia-maria-deane-5a7285275)
-[![Portfolio](https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sofiadeane.github.io)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sofiamariadeane@gmail.com)
+**I build systems with purpose, designed around the people who use them.** I'm in my 4th year of Information Systems Engineering at UTN FRBA (GPA 8.44/10), and I speak English at C2 level. I'm looking for an internship or my first job in [data](https://sofiadeane.github.io/en/unica/proyectos/datos/), [full stack](https://sofiadeane.github.io/en/unica/proyectos/full-stack/) or [UX/UI](https://sofiadeane.github.io/en/unica/proyectos/ux-ui/): each link shows what I've done in that area.
 
-</div>
+[Ver el portfolio en español](https://sofiadeane.github.io/)
 
-## ⚡ About Me
+## Projects
 
-Currently on my 4th-year of **Information Systems Engineering** Bachelors, studying at UTN FRBA (**3.38 GPA - 8.44/10**). Specialized in full stack development, microservices architecture, and user-centric user experience. Combining deep technical mastery with leadership capabilities and **C2 English proficiency** to engineer high-performance, scalable solutions that are easy to use and enjoyable to explore.
+<table>
+<tr><th width="38%">Project</th><th>What it solves and what I did</th></tr>
+<tr>
+<td><a href="https://sofiadeane.github.io/en/unica/proyectos/donatrack/"><picture><source media="(max-width: 600px)" srcset="assets/project-donatrack-narrow.webp"><img src="assets/project-donatrack-wide.webp" width="300" alt="DonaTrack"></picture></a></td>
+<td>
 
+Donors don't know whether their donation arrived. DonaTrack records the whole journey.
 
-## 🗺️ Projects
+**I closed a flaw that allowed anyone to read any file on the server.** Back end and design, in a team of nine.
 
-> A mix of university engineering projects, real-world work for non-profits, and study tools built to help me and my classmates.
+`Java` `Spring Boot` `PostgreSQL` `GraphQL` `HTMX`
 
-| Project | What It Solves | Stack | ⭐ | 🍴 |
-|---------|----------------|-------|:--:|:--:|
-| [**DonaTrack**](https://github.com/tsorren/DonaTrack-TP-DDS) 🔥 | Distributed microservices under Clean Architecture for donation traceability with event-based async communication and automated CI/CD | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/-Spring-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![GHA](https://img.shields.io/badge/-Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) | [4](https://github.com/tsorren/DonaTrack-TP-DDS/stargazers) | [1](https://github.com/tsorren/DonaTrack-TP-DDS/forks) |
-| [**Codigo a voluntad**](https://github.com/sofiadeane/Tp-dds-CodigoAVoluntad) 🔥 | Open-source plataform that connects NGOs with developers willing to help build the tools they need. | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)  ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | [0](https://github.com/sofiadeane/redesign-Red-por-la-Infancia/stargazers) | [0](https://github.com/sofiadeane/redesign-Red-por-la-Infancia/forks) |
-| [**Red por la Infancia Redesign**](https://github.com/sofiadeane/redesign-Red-por-la-Infancia) | Documents the full redesign process of the Fundación Red por la Infancia platform | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [0](https://github.com/sofiadeane/redesign-Red-por-la-Infancia/stargazers) | [0](https://github.com/sofiadeane/redesign-Red-por-la-Infancia/forks) |
-| [**SSL Parser & Compiler**](https://github.com/sofiadeane/SSL_2025_TPFinal) | Parser and compiler built from scratch in C | ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white) | [1](https://github.com/sofiadeane/SSL_2025_TPFinal/stargazers) | [1](https://github.com/sofiadeane/SSL_2025_TPFinal/forks) |
-| [**Carrito de Compras**](https://github.com/tsorren/dds-tp-carrito-de-compras) | Mini e-commerce system developed as a university project | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | [0](https://github.com/tsorren/dds-tp-carrito-de-compras/stargazers) | [0](https://github.com/tsorren/dds-tp-carrito-de-compras/forks) |
-| [**AM2 Apuntes Interactivos**](https://github.com/sofiadeane/AM2-ApuntesInteractivos) | Platform compiling resources, notes and tips to make Mathematical Analysis 2 clearer and simpler to study | ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white) | [1](https://github.com/sofiadeane/AM2-ApuntesInteractivos/stargazers) | [0](https://github.com/sofiadeane/AM2-ApuntesInteractivos/forks) |
+[Details](https://sofiadeane.github.io/en/unica/proyectos/donatrack/) · [Try it](https://sofiadeane.github.io/donatrack-demo/) · [Code](https://github.com/tsorren/DonaTrack-TP-DDS)
 
-<sup>🔥 = High architectural impact</sup>
+</td>
+</tr>
+<tr>
+<td><a href="https://sofiadeane.github.io/en/unica/proyectos/codigo-a-voluntad/"><picture><source media="(max-width: 600px)" srcset="assets/project-codigo-a-voluntad-narrow.webp"><img src="assets/project-codigo-a-voluntad-wide.webp" width="300" alt="Código a Voluntad"></picture></a></td>
+<td>
 
-## 📊 GitHub Stats
+Some nonprofits need software and can't afford it, and some people in tech want to help. The platform connects them.
 
-<div align="center">
+**I connected 26 screens to the back end.** Front end and back end, in a team of five.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sofiadeane&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0a0f&title_color=4F46E5&icon_color=4F46E5&text_color=c9d1d9">
-  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=sofiadeane&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=4F46E5&icon_color=4F46E5&text_color=24292f">
-</picture>
+`React` `Node.js` `Express` `MongoDB` `Keycloak` `Jest`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sofiadeane&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0a0f&title_color=4F46E5&text_color=c9d1d9">
-  <img alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sofiadeane&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=4F46E5&text_color=24292f">
-</picture>
+[Details](https://sofiadeane.github.io/en/unica/proyectos/codigo-a-voluntad/) · [Try it](https://sofiadeane.github.io/codigo-a-voluntad-demo/) · [Code](https://github.com/sofiadeane/Tp-dds-CodigoAVoluntad)
 
-</div>
+</td>
+</tr>
+<tr>
+<td><a href="https://sofiadeane.github.io/en/unica/dashboard/"><picture><source media="(max-width: 600px)" srcset="assets/project-dashboard-narrow.webp"><img src="assets/project-dashboard-wide.webp" width="300" alt="GitHub dashboard"></picture></a></td>
+<td>
 
-## 🛠️ Tech Stack
+My GitHub profile only shows part of my work. The dashboard brings it together and lets anyone check every number.
 
-<div align="center">
+**It updates itself every day.** Data, design and development, individual work.
 
-**Backend & Distributed Systems**
+`TypeScript` `Node.js` `GraphQL` `GitHub Actions` `Astro`
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+[Details](https://sofiadeane.github.io/en/unica/proyectos/dashboard/) · [Open it](https://sofiadeane.github.io/en/unica/dashboard/) · [Code](https://github.com/sofiadeane/sofiadeane.github.io)
 
-**Low-Level**
+</td>
+</tr>
+<tr>
+<td><a href="https://sofiadeane.github.io/en/unica/proyectos/red-por-la-infancia/"><picture><source media="(max-width: 600px)" srcset="assets/project-red-por-la-infancia-narrow.webp"><img src="assets/project-red-por-la-infancia-wide.webp" width="300" alt="Red por la Infancia redesign"></picture></a></td>
+<td>
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+The foundation's website fails people who arrive on a phone or need urgent help. I'm redesigning it.
 
-**Frontend & Web**
+**I documented 21 problems and analyzed 12 months of usage data.** Research and design, individual work in progress.
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+`Figma` `Google Analytics` `HTML` `CSS` `JavaScript`
 
-**DevOps & Tooling**
+[Details](https://sofiadeane.github.io/en/unica/proyectos/red-por-la-infancia/) · [Case study, in Spanish](https://sofiadeane.github.io/redesign-Red-por-la-Infancia/) · [Code](https://github.com/sofiadeane/redesign-Red-por-la-Infancia)
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+</td>
+</tr>
+<tr>
+<td><a href="https://github.com/sofiadeane/gestion-bicicleteria"><picture><source media="(max-width: 600px)" srcset="assets/project-bike-shop-narrow.webp"><img src="assets/project-bike-shop-wide.webp" width="300" alt="Bike shop management"></picture></a></td>
+<td>
 
-</div>
+A bike shop chain keeps everything in a single table of 291,899 rows, so it's hard to know how much each store sells.
 
----
+**We turned that table into a model that answers eleven business questions.** Migration and BI model, in a team of four.
 
-<div align="center">
+`SQL Server` `T-SQL` `Docker` `GitHub Actions`
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:9aedc4,100:0a0a0f&height=120&section=footer)
+[Code](https://github.com/sofiadeane/gestion-bicicleteria)
 
-</div>
+</td>
+</tr>
+<tr>
+<td><a href="https://sofiadeane.github.io/en/unica/proyectos/r2d2/"><picture><source media="(max-width: 600px)" srcset="assets/project-r2d2-narrow.webp"><img src="assets/project-r2d2-wide.webp" width="300" alt="R2D2"></picture></a></td>
+<td>
+
+To understand an operating system from the inside, we built a simulation: six programs that work together over a network.
+
+**I worked on memory and scheduling,** in a team.
+
+`C` `TCP` `pthreads` `Bash`
+
+[Details](https://sofiadeane.github.io/en/unica/proyectos/r2d2/) · [Code](https://github.com/sofiadeane/tp-2026-1c-R2D2)
+
+</td>
+</tr>
+<tr>
+<td><a href="https://sofiadeane.github.io/en/unica/proyectos/am2/"><picture><source media="(max-width: 600px)" srcset="assets/project-calculus-narrow.webp"><img src="assets/project-calculus-wide.webp" width="300" alt="Calculus II study guide"></picture></a></td>
+<td>
+
+It's hard to study Calculus II from an endless PDF, and some topics need more than a static graph.
+
+**It reached 43 users in one term.** Content and development, individual work.
+
+`HTML` `CSS` `JavaScript` `GeoGebra` `JSXGraph`
+
+[Details](https://sofiadeane.github.io/en/unica/proyectos/am2/) · [Try it, in Spanish](https://sofiadeane.github.io/AM2-ApuntesInteractivos/) · [Code](https://github.com/sofiadeane/AM2-ApuntesInteractivos)
+
+</td>
+</tr>
+<tr>
+<td><a href="https://sofiadeane.github.io/en/unica/proyectos/utn-ba-helper/"><picture><source media="(max-width: 600px)" srcset="assets/project-utn-ba-helper-narrow.webp"><img src="assets/project-utn-ba-helper-wide.webp" width="300" alt="UTN.BA Helper"></picture></a></td>
+<td>
+
+Planning a degree at UTN means cross-checking the curriculum, the prerequisites and the courses already passed by hand.
+
+**I proposed four changes to an extension with 10K users.** They're awaiting review.
+
+`JavaScript` `Chrome extensions`
+
+[Details](https://sofiadeane.github.io/en/unica/proyectos/utn-ba-helper/) · [Code](https://github.com/pablomatiasgomez/utn.ba-helper)
+
+</td>
+</tr>
+<tr><th colspan="2">Smaller projects</th></tr>
+<tr>
+<td><a href="https://sofiadeane.github.io/en/unica/proyectos/datos/"><picture><source media="(max-width: 600px)" srcset="assets/project-student-tracking-narrow.webp"><img src="assets/project-student-tracking-wide.webp" width="300" alt="Student tracking"></picture></a></td>
+<td>
+
+In a classroom, it's hard to see in time who needs help. When I was a math teacher, I tracked it with data.
+
+`Excel` `Power BI` · [Details](https://sofiadeane.github.io/en/unica/proyectos/datos/)
+
+</td>
+</tr>
+<tr>
+<td><a href="https://github.com/sofiadeane/automation-MicSwitcher"><picture><source media="(max-width: 600px)" srcset="assets/project-micswitch-narrow.webp"><img src="assets/project-micswitch-wide.webp" width="300" alt="MicSwitch"></picture></a></td>
+<td>
+
+When Bluetooth headphones connect, a Mac can drop to call-quality sound. This app keeps the built-in mic selected, so the music still sounds good.
+
+`Swift` `CoreAudio` · [Code](https://github.com/sofiadeane/automation-MicSwitcher)
+
+</td>
+</tr>
+<tr>
+<td><a href="https://github.com/sofiadeane/SSL_2025_TPFinal"><picture><source media="(max-width: 600px)" srcset="assets/project-compiler-narrow.webp"><img src="assets/project-compiler-wide.webp" width="300" alt="Micro compiler"></picture></a></td>
+<td>
+
+We extended a compiler for Micro, a small teaching language, with data types, conditionals and loops. Team of five.
+
+`C` · [Code](https://github.com/sofiadeane/SSL_2025_TPFinal)
+
+</td>
+</tr>
+<tr>
+<td><a href="https://github.com/tsorren/dds-tp-carrito-de-compras"><picture><source media="(max-width: 600px)" srcset="assets/project-shopping-cart-narrow.webp"><img src="assets/project-shopping-cart-wide.webp" width="300" alt="Shopping cart"></picture></a></td>
+<td>
+
+The object model of a shopping cart: items, payments and customers. I added the preferred-customer discount, in a team of nine.
+
+`Java` · [Code](https://github.com/tsorren/dds-tp-carrito-de-compras)
+
+</td>
+</tr>
+</table>
+
+**Want to check any of this?** [My dashboard](https://sofiadeane.github.io/en/unica/dashboard/) lets anyone check every number, and it updates itself every day.
